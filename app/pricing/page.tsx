@@ -24,7 +24,7 @@ const packages = [
     description:
       "Suitable for a company that already has a brand image but wants to gain new audiences through short-form video.",
     contents: "3 reels / week  +  1 post / week",
-    price: "500,000",
+    price: "750,000",
     features: [
       "Weekly contents proposal (Monday AM)",
       "Proposal finalised by Monday PM",
@@ -41,7 +41,7 @@ const packages = [
     description:
       "Suitable for a very early-stage start-up that has a product but lacks a marketing strategy and target audience.",
     contents: "7 reels / week  +  3 posts / week",
-    price: "1,000,000",
+    price: "1,500,000",
     features: [
       "Weekly contents proposal (Monday AM)",
       "Proposal finalised by Monday PM",
