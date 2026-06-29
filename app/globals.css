@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-kiwi: #4D7358;
+  --color-kiwi-dark: #3A5A45;
+  --color-kiwi-light: #6B9478;
+  --font-sans: var(--font-geist-sans);
+}
+
+body {
+  background: #ffffff;
+  color: #0a0a0a;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
